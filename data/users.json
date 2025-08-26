@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user_1756184421098_33smc6jlf",
+    "name": "ragav",
+    "email": "ragava22005@gmail.com",
+    "password": "$2b$12$kn76jLnSg78BoVSNqo7zCeLkjMWyl27bza1zU9CMFYWtLoQISkX0S",
+    "role": "student",
+    "createdAt": "2025-08-26T05:00:21.098Z"
+  },
+  {
+    "id": "user_1756187836726_ijgnw07gi",
+    "name": "Ganesh",
+    "email": "ganesh@gmail.com",
+    "password": "$2b$12$0o17yQ7G5ChMmLQYxKZXkuiufTnR5n37X5ltzImG8hvgSV4tB2Igu",
+    "role": "student",
+    "createdAt": "2025-08-26T05:57:16.726Z"
+  },
+  {
+    "id": "user_1756199155887_n6voidfne",
+    "name": "Ragava",
+    "email": "ragava2702@gmail.com",
+    "password": "$2b$12$qnG/0fLsgvR.k4AuXPj2Be6UaGkSDmREgwRMHyt8EqdpvReTLEgYy",
+    "role": "student",
+    "createdAt": "2025-08-26T09:05:55.887Z"
+  }
+]
